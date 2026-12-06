@@ -20,6 +20,7 @@ My independently operated homelab brings together Linux infrastructure, virtuali
 | Remote-access gateway | [Hardening and validation](gateway_vm/remote-access-gateway-hardening-public.md) |
 | Monitoring recovery | [Recovery runbook](lxc_prometheus_grafana/monitoring/monitoring-lxc-hardening-public.md) |
 | Media service | [Jellyfin hardening](jellyfin/jellyfin-lxc-hardening-public.md) |
+| Maze Linux media desktop | [Setup, hardening and validation](maze_linux/index.md) |
 
 ## Current scope
 
